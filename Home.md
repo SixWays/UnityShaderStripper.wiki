@@ -31,7 +31,7 @@ To create a ShaderVariantCollection, go to *Project Settings > Graphics* and pre
 
 **HERE BE DRAGONS.** This is easy to mess up. If a particular shader variant - particularly one using  `multi_compile` keywords that are only activated from code - isn't in there, it'll be pink in your build.
 
-You can manually edit a ShaderVariantCollection to add things, but let's be honest, it's painful. You have to make sure your ShaderVariantCollection(s) really do(es) represent all the shaders you need.
+You can manually edit a ShaderVariantCollection to add things, but let's be honest, it's painful. You have to make sure your ShaderVariantCollection(s) really do(es) represent all the shaders you need, which basically means running through as much of your game in-editor as possible to warm them all up.
 
 The exclusion rules can help however.
 * By default, *Hidden/* shaders are not stripped.
